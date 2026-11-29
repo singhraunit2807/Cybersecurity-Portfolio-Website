@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://singhraunit2807.github.io/Cybersecurity-Portfolio-Website/sitemap.xml
-Sitemap: https://singhraunit2807.github.io/Cybersecurity-Portfolio-Website/sitemap.txt
+Sitemap: https://raunit-cybersecurity.vercel.app/sitemap.xml
+Sitemap: https://raunit-cybersecurity.vercel.app/sitemap.txt
