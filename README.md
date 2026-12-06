@@ -8,6 +8,7 @@ I am a Computer Science and Engineering undergraduate interested in cybersecurit
 
 | Project | Focus |
 | --- | --- |
+| AgentGuard-AI (in development) | Zero-trust security research for third-party AI agent skills; Co-Leader |
 | [LLM Triage API](https://github.com/singhraunit2807/llm-triage-api) | Validated LLM responses and reliable support-message routing |
 | [Backend Auth — Login & Protect](https://github.com/singhraunit2807/flyrank-backend-auth-login-protect) | Express, Supabase Auth, JWT verification and rate limiting |
 | [VoiceOps AI](https://github.com/singhraunit2807/nova-natural-voice-appointment-assistant) | Voice-driven appointment scheduling |
