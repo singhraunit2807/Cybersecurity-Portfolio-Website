@@ -8,13 +8,33 @@ I am a Computer Science and Engineering undergraduate interested in cybersecurit
 
 | Project | Focus |
 | --- | --- |
-| AgentGuard-AI (in development) | Zero-trust security research for third-party AI agent skills; Co-Leader |
+| [AgentGuard-AI](https://raunit-cybersecurity.vercel.app/#agentguard-ai) | AI-powered agent skill security; working research prototype, deployed Public Beta; Co-Leader |
 | [LLM Triage API](https://github.com/singhraunit2807/llm-triage-api) | Validated LLM responses and reliable support-message routing |
 | [Backend Auth — Login & Protect](https://github.com/singhraunit2807/flyrank-backend-auth-login-protect) | Express, Supabase Auth, JWT verification and rate limiting |
 | [VoiceOps AI](https://github.com/singhraunit2807/nova-natural-voice-appointment-assistant) | Voice-driven appointment scheduling |
 | [Image Relevance & Semantic Tagging](https://github.com/singhraunit2807/flyrank-capstone-image-relevance) | Image understanding and semantic relevance |
 | [Search Intelligence Capstone](https://github.com/singhraunit2807/flyrank-search-intelligence-capstone) | Search ranking and discoverability research |
 | [TryHackMe Learning Journey](https://github.com/singhraunit2807/tryhackme-cybersecurity-journey) | Hands-on cybersecurity learning and lab documentation |
+
+## AgentGuard-AI — research project
+
+B.Tech CSE seventh-semester team project. As Co-Leader, I contribute to the development of an AI-assisted security platform for third-party agent skills.
+
+- Static command, file-access, network and dependency analysis; SKILL.md and ZIP inspection.
+- Offline ML classification, hybrid review decisions, dependency reachability and SHA-256 file integrity checks.
+- Local ECDSA signed permission verification and an approved read-only gVisor probe.
+- FastAPI security dashboard and JSON report export; cloud scanning does not execute uploaded skills.
+
+**Validation:** 337 local tests passed, one skipped. Token-free text and ZIP scans passed local Beta tests; live firewall blocking was observed. Public Beta is deployed, with public scans paused pending activation. This is a research prototype, not a production security guarantee.
+
+| Resource | Link |
+| --- | --- |
+| Case study | [Portfolio](https://raunit-cybersecurity.vercel.app/#agentguard-ai) |
+| Security console | [Live console](https://agentguard-ai-security.vercel.app/) (authenticated scans) |
+| Public Beta | [Beta dashboard](https://agentguard-ai-public-beta.vercel.app/) (scans paused) |
+| Live API | [Health endpoint](https://agentguard-ai-security.vercel.app/health) |
+| API docs | [Swagger UI](https://agentguard-ai-public-beta.vercel.app/docs) |
+| Source | [Private GitHub repository](https://github.com/singhraunit2807/AgentGuard-AI) (authorized collaborators only) |
 
 ## Website
 
