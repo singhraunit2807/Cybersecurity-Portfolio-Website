@@ -8,7 +8,7 @@ I am a Computer Science and Engineering undergraduate interested in cybersecurit
 
 | Project | Focus |
 | --- | --- |
-| [AgentGuard-AI](https://raunit-cybersecurity.vercel.app/#agentguard-ai) | AI-powered agent skill security; working research prototype, deployed Public Beta; Co-Leader |
+| [AgentGuard-AI](https://raunit-cybersecurity.vercel.app/#agentguard-ai) | AI-powered agent skill security; authenticated live Public Beta, Google-indexed; Co-Leader |
 | [LLM Triage API](https://github.com/singhraunit2807/llm-triage-api) | Validated LLM responses and reliable support-message routing |
 | [Backend Auth — Login & Protect](https://github.com/singhraunit2807/flyrank-backend-auth-login-protect) | Express, Supabase Auth, JWT verification and rate limiting |
 | [VoiceOps AI](https://github.com/singhraunit2807/nova-natural-voice-appointment-assistant) | Voice-driven appointment scheduling |
@@ -25,14 +25,16 @@ B.Tech CSE seventh-semester team project. As Co-Leader, I contribute to the deve
 - Local ECDSA signed permission verification and an approved read-only gVisor probe.
 - FastAPI security dashboard and JSON report export; cloud scanning does not execute uploaded skills.
 
-**Validation:** 337 local tests passed, one skipped. Token-free text and ZIP scans passed local Beta tests; live firewall blocking was observed. Public Beta is deployed, with public scans paused pending activation. This is a research prototype, not a production security guarantee.
+**Status (14 December 2026):** Public homepage and API documentation; mandatory login for text and ZIP scans, email/password and Google sign-in, private scan history, admin authorization, 10 scans per account per UTC day and shared Redis quota safeguards. Anonymous scan rejection passed local and staged integration checks. Google Search Console URL Inspection API returned PASS / Submitted and indexed; keyword ranking remains unverified. Earlier foundation validation: 337 local tests passed, one skipped. This is a research prototype, not a production security guarantee.
+
+**Local LLM research:** Qwen2.5-0.5B-Instruct CPU LoRA fine-tuning (128 training examples): 90.52% accuracy and 90.76% F1 on a reused 116-example test split; 24/24 curated hybrid regression cases passed. Custom LLM inference runs locally, not on Vercel; results are not independent security certification.
 
 | Resource | Link |
 | --- | --- |
 | Case study | [Portfolio](https://raunit-cybersecurity.vercel.app/#agentguard-ai) |
-| Security console | [Live console](https://agentguard-ai-security.vercel.app/) (authenticated scans) |
-| Public Beta | [Beta dashboard](https://agentguard-ai-public-beta.vercel.app/) (scans paused) |
-| Live API | [Health endpoint](https://agentguard-ai-security.vercel.app/health) |
+| Security console / Public Beta | [Live console](https://agentguard-ai-public-beta.vercel.app/) (authenticated scans) |
+| Login | [Login / register](https://agentguard-ai-public-beta.vercel.app/auth) |
+| Live API | [Health endpoint](https://agentguard-ai-public-beta.vercel.app/health) |
 | API docs | [Swagger UI](https://agentguard-ai-public-beta.vercel.app/docs) |
 | Source | [Private GitHub repository](https://github.com/singhraunit2807/AgentGuard-AI) (authorized collaborators only) |
 
