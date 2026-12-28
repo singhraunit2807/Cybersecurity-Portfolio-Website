@@ -1,74 +1,122 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Count 2 /Kids [5 0 R 7 0 R] >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 4 0 obj
-<<
-/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 5 0 obj
-<<
-/PageMode /UseNone /Pages 7 0 R /Type /Catalog
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<<
-/Author (\(anonymous\)) /CreationDate (D:20261228183424+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261228183424+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (\(anonymous\)) /Trapped /False
->>
+<< /Length 4711 >>
+stream
+BT /F2 23 Tf 1 0 0 1 42 795 Tm (Raunit Singh) Tj ET
+BT /F2 11 Tf 1 0 0 1 42 768 Tm (Aspiring Backend AI Engineer | Cybersecurity & Ethical Hacking Enthusiast | B.Tech CSE) Tj ET
+BT /F2 11 Tf 1 0 0 1 42 753 Tm (2027) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 738 Tm (Ranchi, Jharkhand, India | baburajasingh7484@gmail.com) Tj ET
+BT /F1 9 Tf 1 0 0 1 42 724 Tm (github.com/singhraunit2807 | linkedin.com/in/raunit-singh-39849a2b5) Tj ET
+BT /F1 9 Tf 1 0 0 1 42 711 Tm (raunit-cybersecurity.vercel.app | x.com/parmarraunit287) Tj ET
+BT /F2 12 Tf 1 0 0 1 42 690 Tm (PROFILE) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 674 Tm (I am a Computer Science & Engineering undergraduate at Usha Martin University, Ranchi, Jharkhand) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 660 Tm (, passionate about backend engineering, systems development, and cybersecurity.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42 638 Tm (EXPERIENCE) Tj ET
+BT /F2 11 Tf 1 0 0 1 42 622 Tm (Cognifyz IT Solutions Pvt. Ltd. - Software Development Intern) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 607 Tm (Timeline: November 2026 - 20 December 2026) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 593 Tm (- Completed the remote Software Development Internship on 20 December 2026.) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 579 Tm (- Worked on Python-based projects to strengthen programming and problem-solving skills.) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 565 Tm (- Focused on practical application development and software development practices.) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 551 Tm (- Gained hands-on experience through internship assignments.) Tj ET
+BT /F2 11 Tf 1 0 0 1 42 537 Tm (FlyRank AI - Backend AI Engineering & Machine Learning Intern) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 522 Tm (Timeline: July 2026 - September 2026 \(3 months\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 508 Tm (- Worked on AI workflow automation, image relevance, semantic tagging and voice-driven) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 494 Tm (automation.) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 480 Tm (- Built AI decision workflows using React Flow, Inngest, Next.js, React and TypeScript, with) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 466 Tm (OpenAI SDK and Groq AI.) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 452 Tm (- Developed a Python and FastAPI backend for image relevance and semantic tagging.) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 438 Tm (- Worked on VoiceOps AI for voice-based appointment and meeting scheduling, including) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 424 Tm (multilingual voice interaction.) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 410 Tm (- Contributed to implementation, testing, debugging, documentation and project demos; completed) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 396 Tm (26/26 internship assignments and two approved capstones.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42 374 Tm (PROJECTS) Tj ET
+BT /F2 11 Tf 1 0 0 1 42 358 Tm (AgentGuard-AI - AI Agent Security Scanner) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 343 Tm (Zero-trust AI agent skill security platform with authenticated text, ZIP and public GitHub) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 329 Tm (repository scanning, optional CVE lookup, dependency graphs and SHA-256 integrity checks.) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 315 Tm (Separate Windows monitoring and local hybrid LLM research.) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 301 Tm (B.Tech CSE Seventh-Semester Team Research Project - Raunit Singh, Team Member & Administrator) Tj ET
+BT /F2 11 Tf 1 0 0 1 42 287 Tm (eBPF-AIMES) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 272 Tm (AI-assisted Linux runtime security architecture. The current foundation captures file and) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 258 Tm (network activity through eBPF probes; behavioral analytics and risk scoring remain future) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 244 Tm (phases.) Tj ET
+BT /F2 11 Tf 1 0 0 1 42 230 Tm (AegisMesh) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 215 Tm (Zero-bandwidth edge emergency communication system using ESP32, LoRa multi-hop networking, and) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 201 Tm (GPS telemetry.) Tj ET
+BT /F2 11 Tf 1 0 0 1 42 187 Tm (VoiceOps AI) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 172 Tm (Voice-driven scheduling backend that turns spoken requests into validated booking and) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 158 Tm (rescheduling actions.) Tj ET
+BT /F2 11 Tf 1 0 0 1 42 144 Tm (FlyRank AI - Image Relevance & Semantic Tagging) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 129 Tm (Built and deployed an AI-powered image relevance workflow with Gemini Vision, semantic ranking,) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 115 Tm (persistent storage, and explainable suggestions with human review.) Tj ET
+BT /F2 11 Tf 1 0 0 1 42 101 Tm (Google Search Ranking & Discoverability) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 86 Tm (Machine-learning workflow that identifies content with signals associated with future) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 72 Tm (search-performance decline and ranks what should be reviewed first.) Tj ET
+endstream
 endobj
 7 0 obj
-<<
-/Count 1 /Kids [ 4 0 R ] /Type /Pages
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2485
->>
+<< /Length 2546 >>
 stream
-Gatm<gNM=2&q&#,oM^c_LQ]W7DP!2[(!<CTEYOAUAC$Y[LkJ48,f'LI3Qfrl"2%`2XI.jAHt$5(#W0,mWs^bXLHh[8*@(WO5+Kqm0J2e__0!6upiCEQGCR@`X-$/l3uIX;%Le,FmV(hB@sGK;F)9;H6FYPgN@Y<!a$"K+!3ps-;jtr\2Y[T]@"G.UYki*`F6%F;ZTl>(IL'R:;P["'R\ed&2t4S6s"ERu++k/R_Om0h)YBVqHFC32mAn3#>:lg@0RN*-4iV6*_a,BU:A$VD>Hoo+34gHP"&2.MGi5H'Q;T3j4fnCgUe)%<k`3YFUS87i(NDJ/6+/?.>((&=_bXM:q^GC.8q!GM(j-'%%9!Fjfh$gP)/p6$nIUg>1r)aO7c5q@3/"n+,-W1VZ4u_)[\G$ZEo/''F82X%9FD)*n_oZm^7LA29aHY1?pci++C@^C:`MM@kMKKdUDr]uN:`"LlXFo9>:-+SUTU6TYsP4(NI&K_gmk2O2"]3(M"P++eRMa.?B4C9V`ONrjG\r'l'G1o\Z#7Mp.^UoLe*?#-Qg'oOhl9a8FL%&q#Rmlh?p@]MJHkJe]4(:G?_./4@WZ+0)8>,i.)Oq@KgCCSn*OCZE=:!dsrWVC]7eSTL_F"[Xs/9OVB\WMaMVI'-rYj+>Mpl_attqSg41C=Nh5aSM(G*[]Bf31napnbGASc>Vg1O?VOu0%C[#sNG1_UfE79PK)Gna8V9>P5J&LFdl3?<oab&>^/i_NQ_h=bgtSfd=d_se4nl:pE,Y\tM^WE)W4G+/a*Io]=hMdAISdWHQXpWVVjAT6WK,p;hm;nQ9bHj1l<+5^FT>'#F.177l^'_0Z2Ra(YGq:l[sZ4odUG#G_26gQc=k!abe=b43*,;Z9rUAniN?d4Jc+84VI,E_A53rUG6EnfLEWlI;]JB*Sd0Q4%CMHY(\AJ1*Y_CO$<@$6iKeg.<Psot&9)0/-M&#Fl46B:F7C0SCPh?2\]\C&A.X;A6n4T7[R?R%=h^PSKHTih1m$h7,ImW8,]N'uRCH>T]"BjeE+>uX?O8o\?(r;o.@r;j.+BF[rSH;?JUOV(<CB8lRsc5@i&_[dZU(*&=XYL[bf*W3"Jn.FM%3."9*$J-#'[bf/Hb-_73F$gaZ:$[+JnXkM[)+)_1&e.Wq`Y-S3Kj&l7e%0]LY_C+fGG,dJK:ql=Z``-uoXqa_<9ff_0#)@Bj.Ki.[E22-((39HJ;&-0VJAZ6C0Um7Z@VMZ>s(0s!?1N/AK)p14_/@p#<Nn<pV5I`tbQ.=2%jl^e-?,=po;X0OUe@g#Z/gJNro!J6KEK3r,A1<\[7.Cg?j&iEA/S>e=oFa8D-c?O^Tr4L3AM8QnqO@d4<o**N^DO#6k;l$esWc5SHO(^-*2CLR1lSL"i5r0O'*jMdZ?Y(;4A8u"Lat9aO\NBK?%tM+Q#6/GcQ6#/gjJql?((M28@T@Jk,*g[$G!^cNNM74W1b<+4BXQ;="jha01#iIC$2um])6k1OWP6X?A2,fH7WLLlU/tP8);1[5_33u%/*QgCR^Wah8ghri*h+GoZ)m6\*\0j7dYt\Iq=Mn[UqZ((YHNdf3`4mB1o?fX-"KOG8J;`LO9Zfi_!9ctJWc9CE6><eS-q1-HJU"?O*CZAk>h3fIWZ#%&&4p=Kl#Ad*S^O&<pm(6Q4UFg.u\sJb%&>X-3U(N^aIm=g19U2el;!t[Om*;:/rYV^RMf2WIqhn:c)&4!A@4poD,,eeRheT(p_+MZ.t,rp`8(eY]?0kJ,2D;)(>PXgl3[_g!nA/r^ZQfJ</(\7(4!85&cHMW/2fh>Gaub&%=5!FE;1!TR!7eU6j&+BAtMu(:%Y6:/sgJiCTW9.E*juJ\Cg_U;0GLZr8(:Sf+_dhFK"/n3Om(82i@L43#e_Jm^J&&JG:BYl(2Lp;oPg3'K<BL@h(7\LM6n\dWZ;VKl;Hk>]^LrGX]dptj'G(99L6e(!a-7t>5Imq2`Cg%E`u)=Ye,!^.<iM>cerfj]$rn^h_uF2a@/a_,MqduX+2Hf\_OS,@JNA5Cp!,rB.7m4CX]:M&=p>PB&RK^0L4peU$+F`76/Y9R?b1r)Bh5O/Tq6T2t4,HC3-YA_*'L:R;E2kRQU$e%-0m_eJ-/R`^`D@>eeq8LZo.?Eu>bMRe>)tRdH8#X35VJY24^.4gh_AnOE>.JDjn?6)@K"QDZeQA`\'Bk,s0q+hIY?Si$Mq0P0<D+l#m=hCEp_d8bN'jr@if%2i0/-@&PbRpo:N3km`0\nmi8a)L<;2sHc)0nr/HE3TVde-)?2<@$/#hEX94KQ%8;huSHE7\]'XdDD4pom0/>io'K`RB:7Y5:*mo@Q@96832"4&tn>j-C'Y)Mub;]WGL2EfSh_EoVKSP#f80.Ms=TA\j(#8rA>0TC_6_HHiO9,YK;oj/@T7Q/;_#gnWAU#QT`PTE#ri$"(WJ5N_g8Thn:4MYI<<5IQMLOlEiF_@dNcHh)/'gZGhT6qiqq]B3XbYJ~>endstream
+BT /F2 12 Tf 1 0 0 1 42 787 Tm (TECHNICAL SKILLS) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 771 Tm (Systems & Security: Linux, eBPF, ESP32, LoRa) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 757 Tm (Backend & AI: FastAPI, REST APIs, LLMs, NLP, Whisper, Pydantic, SQLAlchemy, JWT) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 743 Tm (Programming Languages: Python, C++, SQL) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 729 Tm (Infrastructure & Tools: PostgreSQL, SQLite, Docker, GitHub Actions, Pytest) Tj ET
+BT /F2 12 Tf 1 0 0 1 42 707 Tm (EDUCATION) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 691 Tm (Usha Martin University, Ranchi, Jharkhand | B.Tech - Computer Science & Engineering | August) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 677 Tm (2023 - May 2027 \(expected\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 663 Tm (MAHAVIR COLLEGE GAYAJI, BIHAR | Intermediate | 2022) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 649 Tm (MINEHAHA HF EDUCATIONAL CENTRE, GAYAJI, BIHAR | Matriculation | 2020) Tj ET
+BT /F2 12 Tf 1 0 0 1 42 627 Tm (ACHIEVEMENTS & COMMUNITY) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 611 Tm (Start-Up Pitch Competition - Finalist \(AegisMesh\) | Role: Team NEXAEGIS - Finalist | Timeline:) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 597 Tm (August 2026) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 583 Tm (MSME Idea Hackathon 6.0 - Project Pitch \(VoiceOps AI\) | Role: Team RapiFy - Project Pitch |) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 569 Tm (Venue: Jharkhand Government Tool Room, Ranchi) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 555 Tm (Indian Army Terrier CTF Challenge - Cybersecurity CTF | Team 9581TriRoot | September 2026 |) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 541 Tm (Identified 5 out of 11 flags in a controlled CTF environment, including prototype-pollution and) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 527 Tm (role-escalation analysis.) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 513 Tm (DevSparks 2025 - Organizer Team) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 499 Tm (PreHype 2026 - Organizer Team) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 485 Tm (DevFest Ranchi 2025 - Attendee) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 471 Tm (DevFest Ranchi 2026 - Attendee) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 457 Tm (Martinovation 2025 - Member of Logistics & Hospitality) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 443 Tm (Martinovation 2026 - Head of Logistics) Tj ET
+BT /F2 12 Tf 1 0 0 1 42 421 Tm (CERTIFICATIONS) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 405 Tm (Certifications 30 | Selected: Ethical Hacker, Introduction to Cybersecurity, Python Essentials) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 391 Tm (1, AI Fluency for Builders, Claude Platform 101, Model Context Protocol \(MCP\), Cybersecurity) Tj ET
+BT /F1 10 Tf 1 0 0 1 42 377 Tm (Mastery, Ethical Hacking with AI) Tj ET
+endstream
 endobj
 xref
 0 9
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000524 00000 n 
-0000000592 00000 n 
-0000000872 00000 n 
-0000000931 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000402 00000 n 
+0000005164 00000 n 
+0000005300 00000 n 
 trailer
-<<
-/ID 
-[<a4c5cdfda4dc44a3010e6d1feaed7ab4><a4c5cdfda4dc44a3010e6d1feaed7ab4>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 6 0 R
-/Root 5 0 R
-/Size 9
->>
+<< /Size 9 /Root 1 0 R >>
 startxref
-3507
+7897
 %%EOF
