@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://raunit-cybersecurity.vercel.app/</loc>
-  </url>
+  <url><loc>https://raunit-cybersecurity.vercel.app/</loc></url>
+  <url><loc>https://raunit-cybersecurity.vercel.app/projects/agentguard-ai.html</loc></url>
+  <url><loc>https://raunit-cybersecurity.vercel.app/projects/search-capstone.html</loc></url>
+  <url><loc>https://raunit-cybersecurity.vercel.app/projects/image.html</loc></url>
+  <url><loc>https://raunit-cybersecurity.vercel.app/projects/voice.html</loc></url>
+  <url><loc>https://raunit-cybersecurity.vercel.app/projects/aegis.html</loc></url>
+  <url><loc>https://raunit-cybersecurity.vercel.app/projects/aimes.html</loc></url>
 </urlset>
