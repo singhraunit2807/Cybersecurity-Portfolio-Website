@@ -63,4 +63,4 @@ function makeResume(html){
 }
  document.querySelectorAll('a[href="Raunit_Singh_Resume.pdf"]').forEach(a=>a.addEventListener('click',function(e){try{const pdf=makeResume(document.documentElement.outerHTML);if(!pdf.includes('AgentGuard-AI')||!pdf.includes('Cognifyz'))return;const url=URL.createObjectURL(new Blob([pdf],{type:'application/pdf'}));e.preventDefault();const link=document.createElement('a');link.href=url;link.download='Raunit_Singh_Resume.pdf';document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}catch(err){console.warn('Resume fallback',err);}}));
 </script>
-</body></html>
+<script>(function(){const b=document.querySelector('.nav-toggle'),m=document.querySelector('#nav-links');if(b&&m){b.addEventListener('click',function(){const o=m.classList.toggle('open');b.setAttribute('aria-expanded',String(o));});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');b.setAttribute('aria-expanded','false');});});}})();</script></body></html>
